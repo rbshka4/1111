@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кулинарные курсы</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background: url('background.jpg') no-repeat center center/cover;
+    }
+    .overlay {
+      background: rgba(0, 0, 0, 0.15);
+    }
+  </style>
+</head>
+<body class="text-gray-800">
+
+  <!-- Header -->
+  <header class="overlay fixed w-full top-0 z-50">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-serif text-white">Gusto</h1>
+      <nav class="space-x-6">
+        <a href="#courses" class="text-white hover:text-red-400">Курсы</a>
+        <a href="#about" class="text-white hover:text-red-400">О нас</a>
+        <a href="#contact" class="text-white hover:text-red-400">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="h-screen flex items-center justify-center relative">
+    <div class="bg-white bg-opacity-90 p-8 rounded-2xl shadow-lg text-center max-w-xl">
+      <h2 class="text-4xl font-serif mb-6">Раскройте свой вкус</h2>
+      <p class="mb-6 text-lg">Готовьте как шеф-повар у себя дома</p>
+      <a href="#courses" class="bg-red-600 text-white px-6 py-3 rounded-xl font-semibold hover:bg-red-700 transition">Выбрать курс</a>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section id="courses" class="py-16 bg-white bg-opacity-95">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-serif text-center mb-12">Наши курсы</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Course Card -->
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+          <img src="course1.jpg" alt="Курс 1" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <h4 class="text-xl font-semibold mb-2">Французская кухня</h4>
+            <p class="text-gray-600 mb-4">Научитесь готовить классические блюда Франции — от крок-месье до соуса бешамель.</p>
+            <a href="#" class="text-red-600 font-semibold">Подробнее →</a>
+          </div>
+        </div>
+        <!-- Repeat for other courses -->
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+          <img src="course2.jpg" alt="Курс 2" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <h4 class="text-xl font-semibold mb-2">Средиземноморские блюда</h4>
+            <p class="text-gray-600 mb-4">Свежие овощи, оливковое масло и легкость вкусов — освоим лучшие рецепты Средиземноморья.</p>
+            <a href="#" class="text-red-600 font-semibold">Подробнее →</a>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+          <img src="course3.jpg" alt="Курс 3" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <h4 class="text-xl font-semibold mb-2">Выпечка и десерты</h4>
+            <p class="text-gray-600 mb-4">Бриоши, круассаны и лучшие сладкие шедевры с французским акцентом.</p>
+            <a href="#" class="text-red-600 font-semibold">Подробнее →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-16 bg-white bg-opacity-95">
+    <div class="container mx-auto max-w-4xl text-center">
+      <h3 class="text-3xl font-serif mb-6">О нас</h3>
+      <p class="text-gray-700 text-lg">Мы объединяем лучшие традиции мировой кухни и современные техники готовки. Наши курсы разработаны профессиональными шеф-поварами, чтобы вы могли готовить вкусные и красивые блюда дома.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="bg-green-900 text-white py-8">
+    <div class="container mx-auto text-center">
+      <p class="mb-4">Свяжитесь с нами: info@gusto.ru</p>
+      <p class="text-sm">© 2025 Gusto. Все права защищены.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
